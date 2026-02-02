@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About TaskFlow - Our Mission &amp; Team</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <script src="script.js" defer></script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-[#111418] dark:text-white transition-colors duration-300">
+    <header
+        class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-solid border-[#f0f2f4] dark:border-slate-800 px-4 md:px-20 lg:px-40 py-3">
+        <div class="max-w-[1200px] mx-auto flex items-center justify-between whitespace-nowrap">
+            <a href="index.html"
+                class="flex items-center gap-4 text-[#111418] dark:text-white hover:opacity-80 transition-opacity">
+                <div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+                    <span class="material-symbols-outlined">account_tree</span>
+                </div>
+                <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">TaskFlow</h2>
+            </a>
+            <div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+                <nav class="flex items-center gap-9">
+                    <a class="text-sm font-medium leading-normal hover:text-primary transition-colors"
+                        href="product.html">Product</a>
+                    <a class="text-sm font-medium leading-normal hover:text-primary transition-colors"
+                        href="features.html">Features</a>
+                    <a class="text-sm font-medium leading-normal hover:text-primary transition-colors"
+                        href="pricing.html">Pricing</a>
+                    <a class="text-sm font-bold leading-normal text-primary" href="about.html">About</a>
+                </nav>
+                <button
+                    class="open-modal-btn flex min-w-[100px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-all">
+                    <span class="truncate">Get Started</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="px-4 md:px-20 lg:px-40 py-16 md:py-28 bg-white dark:bg-slate-900 overflow-hidden">
+            <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                <div class="flex-1 space-y-6">
+                    <div
+                        class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider rounded-full">
+                        Our Mission
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-black leading-[1.1] tracking-tight">
+                        Making the world more productive, <span class="text-primary">one task at a time.</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-[#617289] dark:text-slate-400 leading-relaxed max-w-[600px]">
+                        We believe that focus is the ultimate competitive advantage. Our mission is to strip away the
+                        noise and complexity of modern work, giving teams the space to do what they do best.
+                    </p>
+                    <div class="pt-4">
+                        <button
+                            class="open-modal-btn h-14 px-8 bg-primary text-white font-bold rounded-xl hover:shadow-xl hover:shadow-primary/30 transition-all">Join
+                            our journey</button>
+                    </div>
+                </div>
+                <div class="flex-1 relative">
+                    <div class="relative w-full aspect-square rounded-3xl overflow-hidden shadow-2xl">
+                        <img alt="People collaborating in a bright workspace" class="w-full h-full object-cover"
+                            src="assets/People collaborating in a bright workspace.jpg" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+                    </div>
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 hidden lg:block">
+                        <div class="flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center text-primary">
+                                <span class="material-symbols-outlined">favorite</span>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold">Built with love</p>
+                                <p class="text-xs text-[#617289]">By a team of 40+ people</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="px-4 md:px-20 lg:px-40 py-24 bg-background-light dark:bg-background-dark">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-black mb-4">The Values That Guide Us</h2>
+                    <p class="text-[#617289] dark:text-slate-400 max-w-[600px] mx-auto">Our culture is built on three
+                        fundamental principles that shape every product decision we make.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div
+                        class="p-8 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center group hover:-translate-y-2 transition-transform duration-300">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-4xl">visibility</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Radical Transparency</h3>
+                        <p class="text-[#617289] dark:text-slate-400">We believe in open communication, sharing our
+                            roadmap, successes, and failures openly with our team and our users.</p>
+                    </div>
+                    <div
+                        class="p-8 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center group hover:-translate-y-2 transition-transform duration-300">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-4xl">bolt</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Unyielding Speed</h3>
+                        <p class="text-[#617289] dark:text-slate-400">Software should be invisible. We optimize for
+                            sub-millisecond interactions because your tools should never slow you down.</p>
+                    </div>
+                    <div
+                        class="p-8 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center group hover:-translate-y-2 transition-transform duration-300">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-4xl">auto_awesome</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Elegant Simplicity</h3>
+                        <p class="text-[#617289] dark:text-slate-400">Simple is hard. We obsess over removing
+                            unnecessary features so you can focus on the work that actually matters.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="px-4 md:px-20 lg:px-40 py-24 bg-white dark:bg-slate-900">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-20">
+                    <h2 class="text-3xl md:text-4xl font-black mb-4">Our Journey</h2>
+                    <p class="text-[#617289] dark:text-slate-400">From a small garage project to a global workspace.</p>
+                </div>
+                <div class="relative timeline-line space-y-24">
+                    <div class="relative flex flex-col md:flex-row items-center gap-8 md:gap-0">
+                        <div class="flex-1 text-right pr-12 hidden md:block">
+                            <h3 class="text-2xl font-black text-primary">2023</h3>
+                            <p class="text-lg font-bold">The Spark</p>
+                            <p class="text-[#617289] dark:text-slate-400">TaskFlow was born out of frustration with
+                                bloated project management tools.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-white dark:bg-slate-800 border-4 border-primary rounded-full z-10 flex items-center justify-center">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                        </div>
+                        <div class="flex-1 md:pl-12 text-center md:text-left">
+                            <div class="md:hidden">
+                                <h3 class="text-2xl font-black text-primary">2023</h3>
+                                <p class="text-lg font-bold">The Spark</p>
+                            </div>
+                            <div class="aspect-video bg-slate-100 dark:bg-slate-800 rounded-2xl overflow-hidden mt-4">
+                                <img alt="Early sketches of TaskFlow" class="w-full h-full object-cover"
+                                    src="assets/Frustration.jpg" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative flex flex-col md:flex-row items-center gap-8 md:gap-0">
+                        <div class="flex-1 md:pr-12 order-2 md:order-1 text-center md:text-right">
+                            <div class="md:hidden">
+                                <h3 class="text-2xl font-black text-primary">2024</h3>
+                                <p class="text-lg font-bold">The Launch</p>
+                            </div>
+                            <div class="aspect-video bg-slate-100 dark:bg-slate-800 rounded-2xl overflow-hidden mt-4">
+                                <img alt="First team office" class="w-full h-full object-cover"
+                                    src="assets/Team Office.jpg" />
+                            </div>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-white dark:bg-slate-800 border-4 border-primary rounded-full z-10 flex items-center justify-center order-1 md:order-2">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                        </div>
+                        <div class="flex-1 pl-12 hidden md:block order-3">
+                            <h3 class="text-2xl font-black text-primary">2024</h3>
+                            <p class="text-lg font-bold">The Launch</p>
+                            <p class="text-[#617289] dark:text-slate-400">Our beta program reached 5,000 users in just
+                                two months. We hired our first ten employees.</p>
+                        </div>
+                    </div>
+                    <div class="relative flex flex-col md:flex-row items-center gap-8 md:gap-0">
+                        <div class="flex-1 text-right pr-12 hidden md:block">
+                            <h3 class="text-2xl font-black text-primary">2026</h3>
+                            <p class="text-lg font-bold">A Global Community</p>
+                            <p class="text-[#617289] dark:text-slate-400">Now powering over 100,000 teams worldwide with
+                                a remote-first, diverse team.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-white dark:bg-slate-800 border-4 border-primary rounded-full z-10 flex items-center justify-center">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                        </div>
+                        <div class="flex-1 md:pl-12 text-center md:text-left">
+                            <div class="md:hidden">
+                                <h3 class="text-2xl font-black text-primary">2026</h3>
+                                <p class="text-lg font-bold">A Global Community</p>
+                            </div>
+                            <div class="aspect-video bg-slate-100 dark:bg-slate-800 rounded-2xl overflow-hidden mt-4">
+                                <img alt="TaskFlow global team meeting" class="w-full h-full object-cover"
+                                    src="assets/Global Community.jpeg" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="px-4 md:px-20 lg:px-40 py-24 bg-background-light dark:bg-background-dark">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
+                    <div class="max-w-xl">
+                        <h2 class="text-3xl md:text-4xl font-black mb-4">The Humans Behind the Code</h2>
+                        <p class="text-[#617289] dark:text-slate-400">We are designers, engineers, and creators who are
+                            passionate about the future of work.</p>
+                    </div>
+                    <button
+                        class="open-modal-btn flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all">
+                        See Open Roles <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="group cursor-pointer">
+                        <div
+                            class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 grayscale group-hover:grayscale-0 transition-all duration-500">
+                            <img alt="Alex Rivers"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                src="assets/Alex Rivers.jpg" />
+                        </div>
+                        <h4 class="font-bold text-lg text-[#111418] dark:text-white">Alex Rivers</h4>
+                        <p class="text-sm text-[#617289]">Founder &amp; CEO</p>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div
+                            class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 grayscale group-hover:grayscale-0 transition-all duration-500">
+                            <img alt="Sarah Chen"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                src="assets/Sarah Chen.jpg" />
+                        </div>
+                        <h4 class="font-bold text-lg text-[#111418] dark:text-white">Sarah Chen</h4>
+                        <p class="text-sm text-[#617289]">Head of Design</p>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div
+                            class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 grayscale group-hover:grayscale-0 transition-all duration-500">
+                            <img alt="Marcus Wright"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                src="assets/Marcus Wright.jpg" />
+                        </div>
+                        <h4 class="font-bold text-lg text-[#111418] dark:text-white">Marcus Wright</h4>
+                        <p class="text-sm text-[#617289]">Engineering Lead</p>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div
+                            class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 grayscale group-hover:grayscale-0 transition-all duration-500">
+                            <img alt="Elena Rodriguez"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                src="assets/Elena Rodriguez.jpg" />
+                        </div>
+                        <h4 class="font-bold text-lg text-[#111418] dark:text-white">Elena Rodriguez</h4>
+                        <p class="text-sm text-[#617289]">Product Strategy</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="px-4 md:px-20 lg:px-40 py-20">
+            <div
+                class="max-w-[1200px] mx-auto bg-primary rounded-3xl p-12 text-center text-white flex flex-col items-center gap-8 shadow-2xl shadow-primary/40 relative overflow-hidden">
+                <div
+                    class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl">
+                </div>
+                <div
+                    class="absolute bottom-0 left-0 w-64 h-64 bg-black/10 rounded-full translate-y-1/2 -translate-x-1/2 blur-3xl">
+                </div>
+                <h2 class="text-3xl md:text-5xl font-black max-w-[800px] leading-tight z-10">Be part of the productivity
+                    revolution.</h2>
+                <p class="text-white/80 text-lg md:text-xl max-w-[600px] z-10">Thousands of teams are already reclaiming
+                    their time. Start your journey with TaskFlow today.</p>
+                <div class="flex flex-wrap justify-center gap-4 z-10">
+                    <button
+                        class="open-modal-btn h-14 px-8 bg-white text-primary font-bold rounded-xl hover:shadow-xl hover:bg-slate-50 transition-all">Create
+                        your free account</button>
+                    <button
+                        class="open-modal-btn h-14 px-8 border border-white/30 text-white font-bold rounded-xl hover:bg-white/10 transition-all">Talk
+                        to our team</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer
+        class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 md:px-20 lg:px-40 py-16">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12">
+            <div class="col-span-2">
+                <div class="flex items-center gap-3 text-primary mb-6">
+                    <span class="material-symbols-outlined text-3xl">account_tree</span>
+                    <h2 class="text-xl font-bold text-[#111418] dark:text-white">TaskFlow</h2>
+                </div>
+                <p class="text-[#617289] dark:text-slate-400 max-w-[300px] mb-6">Building the world's most intuitive
+                    workspace for modern teams.</p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined">public</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined">mail</span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Product</h4>
+                <ul class="space-y-4 text-sm text-[#617289] dark:text-slate-400">
+                    <li><a class="hover:text-primary" href="features.html">Features</a></li>
+                    <li><a class="hover:text-primary" href="#">Integrations</a></li>
+                    <li><a class="hover:text-primary" href="pricing.html">Pricing</a></li>
+                    <li><a class="hover:text-primary" href="#">Roadmap</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Company</h4>
+                <ul class="space-y-4 text-sm text-[#617289] dark:text-slate-400">
+                    <li><a class="hover:text-primary" href="about.html">About Us</a></li>
+                    <li><a class="hover:text-primary" href="#">Careers</a></li>
+                    <li><a class="hover:text-primary" href="#">Blog</a></li>
+                    <li><a class="hover:text-primary" href="#">Press</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Support</h4>
+                <ul class="space-y-4 text-sm text-[#617289] dark:text-slate-400">
+                    <li><a class="hover:text-primary" href="#">Help Center</a></li>
+                    <li><a class="hover:text-primary" href="#">Contact Us</a></li>
+                    <li><a class="hover:text-primary" href="#">Status</a></li>
+                    <li><a class="hover:text-primary" href="#">Privacy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="max-w-[1200px] mx-auto mt-16 pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-[#617289]">
+            <p>© 2026 TaskFlow Inc. All rights reserved.</p>
+            <div class="flex gap-8">
+                <a class="hover:text-primary" href="#">Terms of Service</a>
+                <a class="hover:text-primary" href="#">Privacy Policy</a>
+                <a class="hover:text-primary" href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+    <!-- Get Started Modal -->
+    <div id="get-started-modal"
+        class="hidden fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-[100] p-4">
+        <!-- Modal Container -->
+        <div
+            class="bg-white dark:bg-[#1a232e] w-full max-w-3xl flex flex-col md:flex-row rounded-xl overflow-hidden shadow-2xl relative">
+            <!-- Close Button -->
+            <button id="close-modal-btn"
+                class="absolute top-4 right-4 text-[#617289] hover:text-[#111418] dark:hover:text-white transition-colors z-10">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <!-- Left Panel: Brand & Value Prop -->
+            <div class="w-full md:w-5/12 bg-primary/10 dark:bg-primary/5 p-6 md:p-8 flex flex-col">
+                <div class="mb-8">
+                    <div class="flex items-center gap-2 mb-2">
+                        <div class="w-8 h-8 bg-primary rounded flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white text-xl">account_tree</span>
+                        </div>
+                        <p
+                            class="text-[#111418] dark:text-white text-2xl font-black leading-tight tracking-[-0.033em] font-display">
+                            TaskFlow</p>
+                    </div>
+                    <p class="text-primary font-semibold text-lg">Supercharge your productivity.</p>
+                </div>
+                <div class="space-y-4 flex-grow">
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+                        <div>
+                            <p class="text-[#111418] dark:text-white font-medium">Free 14-day trial</p>
+                            <p class="text-[#617289] text-sm">Full access to all premium features.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+                        <div>
+                            <p class="text-[#111418] dark:text-white font-medium">No credit card required</p>
+                            <p class="text-[#617289] text-sm">Start managing tasks in seconds.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+                        <div>
+                            <p class="text-[#111418] dark:text-white font-medium">Unlimited projects</p>
+                            <p class="text-[#617289] text-sm">Organize everything in one place.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8 pt-6 border-t border-[#dbe0e6] dark:border-gray-700">
+                    <p class="text-[#617289] text-sm">Trusted by 10,000+ teams worldwide.</p>
+                    <div class="flex gap-4 mt-4 opacity-50 grayscale">
+                        <span class="material-symbols-outlined">api</span>
+                        <span class="material-symbols-outlined">hub</span>
+                        <span class="material-symbols-outlined">lan</span>
+                        <span class="material-symbols-outlined">cloud</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Right Panel: Form -->
+            <div class="w-full md:w-7/12 p-6 md:p-8 bg-white dark:bg-[#1a232e]">
+                <div class="max-w-md mx-auto">
+                    <h3
+                        class="text-[#111418] dark:text-white tracking-tight text-3xl font-bold leading-tight pb-2 font-display">
+                        Join TaskFlow today</h3>
+                    <p class="text-[#617289] text-base mb-8">Ready to streamline your workflow?</p>
+                    <form class="space-y-4">
+                        <!-- Full Name -->
+                        <div class="flex flex-col">
+                            <p class="text-[#111418] dark:text-gray-200 text-sm font-semibold pb-1.5">Full Name</p>
+                            <input
+                                class="form-input flex w-full rounded-lg text-[#111418] dark:text-white border border-[#dbe0e6] dark:border-gray-700 bg-white dark:bg-gray-800 focus:outline-0 focus:ring-2 focus:ring-primary focus:border-primary h-12 placeholder:text-[#617289] px-4 text-base font-normal"
+                                placeholder="John Doe" type="text" />
+                        </div>
+                        <!-- Work Email -->
+                        <div class="flex flex-col">
+                            <p class="text-[#111418] dark:text-gray-200 text-sm font-semibold pb-1.5">Work Email</p>
+                            <div class="relative">
+                                <input
+                                    class="form-input flex w-full rounded-lg text-[#111418] dark:text-white border border-primary bg-white dark:bg-gray-800 focus:outline-0 focus:ring-2 focus:ring-primary h-12 placeholder:text-[#617289] px-4 pr-10 text-base font-normal"
+                                    placeholder="name@company.com" type="email" value="alex@design.com" />
+                                <div class="absolute right-3 top-1/2 -translate-y-1/2 text-primary flex items-center">
+                                    <span class="material-symbols-outlined text-xl">check_circle</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Password -->
+                        <div class="flex flex-col">
+                            <p class="text-[#111418] dark:text-gray-200 text-sm font-semibold pb-1.5">Password</p>
+                            <div class="relative">
+                                <input
+                                    class="form-input flex w-full rounded-lg text-[#111418] dark:text-white border border-[#dbe0e6] dark:border-gray-700 bg-white dark:bg-gray-800 focus:outline-0 focus:ring-2 focus:ring-primary h-12 placeholder:text-[#617289] px-4 text-base font-normal"
+                                    placeholder="••••••••" type="password" />
+                                <button class="absolute right-3 top-1/2 -translate-y-1/2 text-[#617289]" type="button">
+                                    <span class="material-symbols-outlined text-xl">visibility</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Action Button -->
+                        <button
+                            class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3.5 px-6 rounded-lg transition-all shadow-lg shadow-primary/20 mt-2"
+                            type="submit">
+                            Create My Account
+                        </button>
+                        <!-- Terms -->
+                        <p class="text-center text-[#617289] text-xs pt-2">
+                            By signing up, you agree to our <a class="text-primary hover:underline" href="#">Terms of
+                                Service</a> and <a class="text-primary hover:underline" href="#">Privacy Policy</a>.
+                        </p>
+                        <!-- Divider -->
+                        <div class="relative py-4">
+                            <div class="absolute inset-0 flex items-center">
+                                <div class="w-full border-t border-[#dbe0e6] dark:border-gray-700"></div>
+                            </div>
+                            <div class="relative flex justify-center text-xs uppercase">
+                                <span class="bg-white dark:bg-[#1a232e] px-2 text-[#617289]">Or sign up with</span>
+                            </div>
+                        </div>
+                        <!-- Social Buttons -->
+                        <div class="grid grid-cols-2 gap-4">
+                            <button
+                                class="flex items-center justify-center gap-2 border border-[#dbe0e6] dark:border-gray-700 py-2.5 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"
+                                type="button">
+                                <img alt="Google Logo" class="w-4 h-4" data-alt="Google icon logo"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuADwhN7nuJG__36VvKr2J-zpzvU3SV8rEmfThVsiSzndLSpWfZm4RV_m1AUWte3CIq-wsvZD4ou7H8-2XdFZEk_kEd0IQxWjSabE8PlWapCmHxqz8pt0Ha4GeTy4TaMtFRo6hAqPAInQCxxhyi43RhLy4n-sjF4ncx48gF4Lwc1X5mlr9oieUo5iCgpSXDUX7NDdBNgw2ZS0ZoZBqJA_lpHx-0hC96cGqLo2rrkU5lSYbFgzmlFqnv9o_QJIHmyNdHxp6iuB_MmbE4" />
+                                <span class="text-sm font-medium text-[#111418] dark:text-white">Google</span>
+                            </button>
+                            <button
+                                class="flex items-center justify-center gap-2 border border-[#dbe0e6] dark:border-gray-700 py-2.5 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"
+                                type="button">
+                                <img alt="Slack Logo" class="w-4 h-4" data-alt="Slack icon logo"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsNN5XQmelEeMO5ze49NuCV06-eej7l_9Fkb_cZCCJU78u1T7s2TkCfuuHjeZ6Xu46xYs_NvD46tjWWvRkRb4yMfFS9Bx2p-99j-XwWqCxyj5xzxDesjUNoY_bDT56rIyqUYy7PhtZrHDB1zQtuHr1NJxm-jIYYfJh8QnPhfdWs0v3vUKnjNs6FakLmK508asFNv8BDLnIm9JC4QwETOicTdGSXZPuaUibhl6byWGzBD5Tb3ZOi11WF1TTMk6Ovgsx49M_T-ttVmk" />
+                                <span class="text-sm font-medium text-[#111418] dark:text-white">Slack</span>
+                            </button>
+                        </div>
+                        <!-- Login Link -->
+                        <p class="text-center text-[#617289] text-sm mt-6">
+                            Already have an account? <a class="text-primary font-bold hover:underline" href="#">Log
+                                in.</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

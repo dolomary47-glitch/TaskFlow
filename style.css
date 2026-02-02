@@ -1,0 +1,41 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.mock-ui-shadow {
+    box-shadow: 0 20px 50px -12px rgba(19, 109, 236, 0.15);
+}
+
+.filter-btn.active {
+    background-color: #136dec;
+    color: white;
+    border-color: #136dec;
+}
+
+.comparison-row:nth-child(even) {
+    background-color: rgb(248 250 252 / 0.5);
+    /* bg-slate-50/50 */
+}
+
+.dark .comparison-row:nth-child(even) {
+    background-color: rgb(30 41 59 / 0.3);
+    /* dark:bg-slate-800/30 */
+}
+
+.timeline-line::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 100%;
+    background-color: #dbe0e6;
+}
+
+.dark .timeline-line::before {
+    background-color: #334155;
+}
