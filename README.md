@@ -11,7 +11,7 @@
 
 ## 📸 Preview
 
-![TaskFlow Banner](assets/README_Banner.jpg)
+![TaskFlow Banner](assets/Readme_Banner.png)
 *Main landing page featuring interactive Lottie animations and responsive design.*
 
 ---
